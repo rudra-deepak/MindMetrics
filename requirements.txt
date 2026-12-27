@@ -1,14 +1,8 @@
-import importlib.metadata as md
 
-packages = [
-    "streamlit",
-    "pandas",
-    "numpy",
-    "scikit-learn",
-    "joblib",
-    "plotly"
-]
-
-with open("requirements.txt", "w") as f:
-    for package in packages:
-        f.write(f"{package}=={md.version(package)}\n")
+streamlit
+pandas
+numpy
+joblib
+requests
+plotly
+scikit-learn
