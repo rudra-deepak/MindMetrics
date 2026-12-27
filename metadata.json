@@ -1,0 +1,75 @@
+{
+    "features": [
+        "Study_Hours",
+        "Age",
+        "Avg_Daily_Usage_Hours",
+        "Daily_Unlocks",
+        "Physical_Activity_Hours",
+        "Sleep_Hours_Per_Night",
+        "Stress_Level",
+        "Gender",
+        "Academic_Level",
+        "Most_Used_Platform",
+        "Purpose_Of_Use",
+        "Grouped_country"
+    ],
+    "gender": [
+        "Female",
+        "Male"
+    ],
+    "academic_level": [
+        "Graduate",
+        "High School",
+        "Undergraduate"
+    ],
+    "platform": [
+        "Facebook",
+        "Instagram",
+        "KakaoTalk",
+        "LINE",
+        "LinkedIn",
+        "Snapchat",
+        "TikTok",
+        "Twitter",
+        "VKontakte",
+        "WeChat",
+        "WhatsApp",
+        "YouTube"
+    ],
+    "purpose": [
+        "Education",
+        "Entertainment",
+        "Networking",
+        "News"
+    ],
+    "stress_level": [
+        "High",
+        "Low",
+        "Medium",
+        "Very High"
+    ],
+    "grouped_country": [
+        "Australia",
+        "Canada",
+        "France",
+        "Germany",
+        "India",
+        "Mexico",
+        "Other",
+        "Turkey",
+        "UK",
+        "USA"
+    ],
+    "top_countries": [
+        "Other",
+        "India",
+        "USA",
+        "Canada",
+        "Australia",
+        "UK",
+        "Germany",
+        "Mexico",
+        "Turkey",
+        "France"
+    ]
+}
