@@ -5,4 +5,4 @@ numpy
 joblib
 requests
 plotly
-scikit-learn
+scikit-learn==1.9.0
